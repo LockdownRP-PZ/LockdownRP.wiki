@@ -4,4 +4,8 @@ This is your guide to the world of LockdownRP; Featuring rules, information, tip
 
 Check out the rulebook here: https://github.com/LockdownRP-PZ/Rulebook
 
-Check out Prisvalde's character writing tips here: https://github.com/LockdownRP-PZ/LockdownRP/blob/master/Prisvalde's%20Application%20Story%20Tips.md
+Check out our character writing guides:
+
+[Prisvalde's Application Story Tips](https://github.com/LockdownRP-PZ/LockdownRP/blob/master/Prisvalde's%20Application%20Story%20Tips.md)
+
+[Wheatbix's Top 10 Character Building Tips](https://github.com/LockdownRP-PZ/LockdownRP/blob/master/Wheatbix's%20Top%2010%20character%20building%20tips.md)
