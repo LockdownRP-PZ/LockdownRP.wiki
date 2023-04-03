@@ -6,6 +6,6 @@ Check out the rulebook here: https://github.com/LockdownRP-PZ/Rulebook
 
 Check out our character writing guides:
 
-[Prisvalde's Application Story Tips](https://github.com/LockdownRP-PZ/LockdownRP/blob/master/Prisvalde's%20Application%20Story%20Tips.md)
+[Prisvalde's Application Story Tips](https://github.com/LockdownRP-PZ/LockdownRP/blob/master/Guides/Prisvalde's%20Application%20Story%20Tips.md)
 
-[Wheatbix's Top 10 Character Building Tips](https://github.com/LockdownRP-PZ/LockdownRP/blob/master/Wheatbix's%20Top%2010%20character%20building%20tips.md)
+[Wheatbix's Top 10 Character Building Tips](https://github.com/LockdownRP-PZ/LockdownRP/blob/master/Guides/Wheatbix's%20Top%2010%20character%20building%20tips.md)
