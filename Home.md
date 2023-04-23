@@ -6,7 +6,7 @@
 
 - The rulebook: https://github.com/LockdownRP-PZ/Rulebook
 
-- The mod list: https://github.com/LockdownRP-PZ/LockdownRP/blob/master/Info/Modlist.md
+- The modlist: https://github.com/LockdownRP-PZ/LockdownRP/blob/master/Info/Modlist.md
 
 - Our character writing guides:
 
