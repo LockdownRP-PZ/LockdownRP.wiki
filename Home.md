@@ -6,6 +6,8 @@
 
 - The rulebook: https://github.com/LockdownRP-PZ/Rulebook
 
+- The mod list: https://github.com/LockdownRP-PZ/LockdownRP/blob/master/Info/Modlist.md
+
 - Our character writing guides:
 
   - [Prisvalde's Application Story Tips](https://github.com/LockdownRP-PZ/LockdownRP/blob/master/Guides/Prisvalde's%20Application%20Story%20Tips.md)
